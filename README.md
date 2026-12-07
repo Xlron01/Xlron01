@@ -25,7 +25,6 @@
 | [Maharat — فورم مهارات الفريق](https://github.com/Xlron01/maharat) | Arabic RTL team-skills platform, in production: live results, search & filters, serverless GitHub-backed storage — [live](https://maharat-opal.vercel.app) | JavaScript · Vercel Functions |
 | [Context Lens](https://github.com/Xlron01/Context-lens) | Browser extension that explains posts and threads in context on X, Reddit, and YouTube; multi-provider AI (BYOK) with a visible pipeline | TypeScript · Vite · vitest |
 | [PinFlow](https://github.com/Xlron01/Pinterest-upload-extension) | One-click Pinterest publisher built on HAR reverse engineering and humanized DOM automation, with remote selector config | Chrome MV3 · JavaScript |
-| [Smart UI Decompiler](https://github.com/Xlron01/Component-Extractor) | Decompiles any web UI component into standalone, Tailwind-compatible HTML — offline, with WebGL/3D backgrounds intact | Chrome MV3 · JavaScript |
 | [Maestro Engine](https://github.com/Xlron01/Maestro-engine) | Data-driven grand-strategy simulation engine: deterministic event-driven core, Utility-AI decisions as data, 15k+ lines across 39 acceptance-gated roadmap tasks | GDScript · Godot 4 |
 | [Mockup Studio](https://github.com/Xlron01/mockup-studio) | Local-first mockup composer: screenshots in device frames on a designer canvas, portfolio-grade PNG/WebM export | Python · Flask · SQLAlchemy |
 
